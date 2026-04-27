@@ -1,0 +1,7 @@
+info:
+  name: Major_League_Soccer_MLS
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

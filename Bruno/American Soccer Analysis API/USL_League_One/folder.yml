@@ -1,0 +1,7 @@
+info:
+  name: USL_League_One
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

@@ -1,0 +1,203 @@
+info:
+  name: /usls/games-GET
+  type: http
+  seq: 11
+  tags:
+    - USL_Super_League
+
+http:
+  method: GET
+  url: "{{baseUrl}}/usls/games"
+  params:
+    - name: game_id
+      value: ""
+      type: query
+      description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+      disabled: true
+    - name: team_id
+      value: ""
+      type: query
+      description: Teams' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+      disabled: true
+    - name: season_name
+      value: ""
+      type: query
+      description: Year of a USL Super League season. Lowest possible value is 2024. Can take a single year or multiple, comma-separated years (e.g., '2013,2014,2015'). Not specifying a year returns all available seasons. Cannot be combined with a date range.
+      disabled: true
+    - name: stage_name
+      value: ""
+      type: query
+      description: "Describes the stage of competition in which a game took place. Can take a single value or multiple, comma-separated values. Valid keywords include: 'Regular Season' and 'Playoffs'."
+      disabled: true
+    - name: status
+      value: ""
+      type: query
+      description: "Describes the status (IE: if it's been played or otherwise) of a game. Can take a single value or multiple, comma-separated values. Valid keywords include: Abandoned, FullTime, PreMatch."
+      disabled: true
+    - name: start_date
+      value: ""
+      type: query
+      description: Start of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+      disabled: true
+    - name: end_date
+      value: ""
+      type: query
+      description: End of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: 200 Response
+    description: OK
+    request:
+      url: "{{baseUrl}}/usls/games"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: team_id
+          value: ""
+          type: query
+          description: Teams' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: season_name
+          value: ""
+          type: query
+          description: Year of a USL Super League season. Lowest possible value is 2024. Can take a single year or multiple, comma-separated years (e.g., '2013,2014,2015'). Not specifying a year returns all available seasons. Cannot be combined with a date range.
+          disabled: true
+        - name: stage_name
+          value: ""
+          type: query
+          description: "Describes the stage of competition in which a game took place. Can take a single value or multiple, comma-separated values. Valid keywords include: 'Regular Season' and 'Playoffs'."
+          disabled: true
+        - name: status
+          value: ""
+          type: query
+          description: "Describes the status (IE: if it's been played or otherwise) of a game. Can take a single value or multiple, comma-separated values. Valid keywords include: Abandoned, FullTime, PreMatch."
+          disabled: true
+        - name: start_date
+          value: ""
+          type: query
+          description: Start of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+        - name: end_date
+          value: ""
+          type: query
+          description: End of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: "{}"
+  - name: 500 Response
+    description: Internal Server Error
+    request:
+      url: "{{baseUrl}}/usls/games"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: team_id
+          value: ""
+          type: query
+          description: Teams' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: season_name
+          value: ""
+          type: query
+          description: Year of a USL Super League season. Lowest possible value is 2024. Can take a single year or multiple, comma-separated years (e.g., '2013,2014,2015'). Not specifying a year returns all available seasons. Cannot be combined with a date range.
+          disabled: true
+        - name: stage_name
+          value: ""
+          type: query
+          description: "Describes the stage of competition in which a game took place. Can take a single value or multiple, comma-separated values. Valid keywords include: 'Regular Season' and 'Playoffs'."
+          disabled: true
+        - name: status
+          value: ""
+          type: query
+          description: "Describes the status (IE: if it's been played or otherwise) of a game. Can take a single value or multiple, comma-separated values. Valid keywords include: Abandoned, FullTime, PreMatch."
+          disabled: true
+        - name: start_date
+          value: ""
+          type: query
+          description: Start of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+        - name: end_date
+          value: ""
+          type: query
+          description: End of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+    response:
+      status: 500
+      statusText: Internal Server Error
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: ""
+  - name: default Response
+    description: Default response.
+    request:
+      url: "{{baseUrl}}/usls/games"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: team_id
+          value: ""
+          type: query
+          description: Teams' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all teams.
+          disabled: true
+        - name: season_name
+          value: ""
+          type: query
+          description: Year of a USL Super League season. Lowest possible value is 2024. Can take a single year or multiple, comma-separated years (e.g., '2013,2014,2015'). Not specifying a year returns all available seasons. Cannot be combined with a date range.
+          disabled: true
+        - name: stage_name
+          value: ""
+          type: query
+          description: "Describes the stage of competition in which a game took place. Can take a single value or multiple, comma-separated values. Valid keywords include: 'Regular Season' and 'Playoffs'."
+          disabled: true
+        - name: status
+          value: ""
+          type: query
+          description: "Describes the status (IE: if it's been played or otherwise) of a game. Can take a single value or multiple, comma-separated values. Valid keywords include: Abandoned, FullTime, PreMatch."
+          disabled: true
+        - name: start_date
+          value: ""
+          type: query
+          description: Start of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+        - name: end_date
+          value: ""
+          type: query
+          description: End of a date range. Must be a valid date in YYYY-MM-DD format. Cannot be combined with `season_name`.
+          disabled: true
+    response:
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: "{}"

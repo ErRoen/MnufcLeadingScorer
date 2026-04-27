@@ -1,0 +1,7 @@
+info:
+  name: USL_Championship
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

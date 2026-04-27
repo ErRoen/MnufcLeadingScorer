@@ -1,0 +1,79 @@
+info:
+  name: /nwsl/games/periods-GET
+  type: http
+  seq: 14
+  tags:
+    - National_Women_s_Soccer_League_NWSL
+
+http:
+  method: GET
+  url: "{{baseUrl}}/nwsl/games/periods"
+  params:
+    - name: game_id
+      value: ""
+      type: query
+      description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3').
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: 200 Response
+    description: OK
+    request:
+      url: "{{baseUrl}}/nwsl/games/periods"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3').
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: "{}"
+  - name: 500 Response
+    description: Internal Server Error
+    request:
+      url: "{{baseUrl}}/nwsl/games/periods"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3').
+    response:
+      status: 500
+      statusText: Internal Server Error
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: ""
+  - name: default Response
+    description: Default response.
+    request:
+      url: "{{baseUrl}}/nwsl/games/periods"
+      method: GET
+      params:
+        - name: game_id
+          value: ""
+          type: query
+          description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3').
+    response:
+      headers:
+        - name: Content-Type
+          value: application/json
+      body:
+        type: json
+        data: "{}"

@@ -1,0 +1,7 @@
+info:
+  name: North_American_Soccer_League_NASL
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

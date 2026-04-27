@@ -1,0 +1,7 @@
+info:
+  name: National_Women_s_Soccer_League_NWSL
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit
