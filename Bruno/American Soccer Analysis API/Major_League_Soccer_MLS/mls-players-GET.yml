@@ -10,7 +10,7 @@ http:
   url: "{{baseUrl}}/mls/players"
   params:
     - name: player_id
-      value: ""
+      value: KAqBNdyZqb,2vQ1NBY8Mr,KPqjKRARQ6,vzqo7EpLqa,9Yqd4X9qvJ,KPqjBBNBq6,gpMOov07Mz,2lqRk3NWQr,ljqE9kzoqx,4JMAk7nkqK,jYQJamlEqG,eVq3yPAGMW,0Oq6lyNdM6,raMyoAOeqd,eVq3yR3yMW,a35rymlLML,Vj58lXp258,gOMnR0wlMw,odMXR02JqY,EGMPYkGA5a,aDQ0aNE3ME,gOMndYAxqw,p6qboGWbQ0
       type: query
       description: Players' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3'). Not specifying an ID returns all players.
       disabled: true

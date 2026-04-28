@@ -7,10 +7,10 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/mls/games/shots"
+  url: "{{baseUrl}}/mls/games/shots?game_id=0Oq6oewXQ6"
   params:
     - name: game_id
-      value: ""
+      value: 0Oq6oewXQ6
       type: query
       description: Games' unique identifiers. Can take a single ID or multiple, comma-separated IDs (e.g., '1,2,3').
   auth: inherit

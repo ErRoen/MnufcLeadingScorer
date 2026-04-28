@@ -1,9 +1,6 @@
 # Environment / secrets
 .env
 
-# Generated output (recreatable via create-images.py)
-images/
-
 # Python
 __pycache__/
 *.py[cod]
